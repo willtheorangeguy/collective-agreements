@@ -12,6 +12,6 @@
     "@collective/db": "*",
     "@collective/shared": "*",
     "tesseract.js": "^5.1.1",
-    "unpdf": "^0.12.1"
+    "unpdf": "^2.2.3"
   }
 }
